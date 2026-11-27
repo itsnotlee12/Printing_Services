@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment & Configuration Secrets
+.env
+.env.*
+!.env.example
+config/.env
+config/.env.*
+!config/.env.example
+
+# Private Customer Uploads & Printing Documents
+uploads/files/*
+!uploads/files/.gitkeep
+
+# Archives & Compressed Files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Logs, Cache & Temporary Files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+cache/
+tmp/
+
+# OS & Editor Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
